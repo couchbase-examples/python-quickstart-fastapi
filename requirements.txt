@@ -1,6 +1,6 @@
 couchbase==4.7.0
 fastapi==0.165.0
-httpx==0.28.1
+httpx==0.29.0
 pydantic==2.14.4
 pydantic-settings==2.16.3
 pytest==9.2.0
