@@ -5,4 +5,4 @@ pydantic==2.14.4
 pydantic-settings==2.16.3
 pytest==9.2.0
 python-dotenv==1.2.4
-uvicorn==0.54.0
+uvicorn==0.56.0
